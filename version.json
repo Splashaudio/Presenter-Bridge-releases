@@ -1,9 +1,9 @@
 {
-  "version": "1.2.0",
-  "notes": "Check for Updates, a Support Presenter Bridge link (Ko-fi) and a link to the Splashaudio website at the bottom of the app.",
+  "version": "1.2.1",
+  "notes": "The app is now called OSC Presenter Bridge.",
   "download": {
-    "mac": "https://github.com/Splashaudio/Presenter-Bridge-releases/releases/download/v1.2.0/Presenter-Bridge-mac-1.2.0.zip",
-    "windows": "https://github.com/Splashaudio/Presenter-Bridge-releases/releases/download/v1.2.0/Presenter-Bridge-windows-1.2.0.zip"
+    "mac": "https://github.com/Splashaudio/Presenter-Bridge-releases/releases/download/v1.2.1/OSC-Presenter-Bridge-mac-1.2.1.zip",
+    "windows": "https://github.com/Splashaudio/Presenter-Bridge-releases/releases/download/v1.2.1/OSC-Presenter-Bridge-windows-1.2.1.zip"
   },
   "page": "https://github.com/Splashaudio/Presenter-Bridge-releases/releases/latest"
 }

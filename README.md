@@ -1,27 +1,27 @@
-# Presenter Bridge
+# OSC Presenter Bridge
 
-Presenter Bridge turns a USB presenter remote into an OSC controller. It listens for the remote's button presses (the receiver shows up as a USB keyboard) and sends an OSC message over UDP for each one, to one or two destinations: ProPresenter, QLab, a lighting desk, or anything else that takes OSC.
+OSC Presenter Bridge turns a USB presenter remote into an OSC controller. It listens for the remote's button presses (the receiver shows up as a USB keyboard) and sends an OSC message over UDP for each one, to one or two destinations: ProPresenter, QLab, a lighting desk, or anything else that takes OSC.
 
 **Download the latest version from [Releases](../../releases/latest).**
 
-Presenter Bridge is free. If you find it useful, you can [support it on Ko-fi](https://ko-fi.com/adamd9922).
+OSC Presenter Bridge is free. If you find it useful, you can [support it on Ko-fi](https://ko-fi.com/adamd9922).
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/adamd9922)
 
 ## Mac
 
 - Needs macOS 13 (Ventura) or later on Apple silicon (M1 or newer).
-- Download `Presenter-Bridge-mac-<version>.zip`, unzip it, and move **OSC Presenter.app** to Applications.
+- Download `OSC-Presenter-Bridge-mac-<version>.zip`, unzip it, and move **OSC Presenter Bridge.app** to Applications.
 - The first time you open it, macOS may say it's from an unidentified developer. Right-click (or Control-click) the app, choose **Open**, then **Open** again. Or go to System Settings ▸ Privacy & Security and click **Open Anyway**.
 - macOS asks for Accessibility permission so the app can hear the remote while another app is in front. Allow it in System Settings ▸ Privacy & Security ▸ Accessibility.
 
 ## Windows
 
 - Needs Windows 10 or 11 (64-bit). Nothing else to install.
-- Download `Presenter-Bridge-windows-<version>.zip`, extract it (right-click the zip, choose **Extract All**), and run **OSC Presenter.exe**.
+- Download `OSC-Presenter-Bridge-windows-<version>.zip`, extract it (right-click the zip, choose **Extract All**), and run **OSC Presenter Bridge.exe**.
 - If Windows SmartScreen warns about an unknown publisher, click **More info** ▸ **Run anyway**.
 
-## Using Presenter Bridge
+## Using OSC Presenter Bridge
 
 1. Plug in the PerfectCue receiver.
 2. Enter the IP address and UDP port for destination **A**, and optionally **B**. Tick each destination you want to send to.
@@ -30,4 +30,4 @@ Presenter Bridge is free. If you find it useful, you can [support it on Ko-fi](h
 5. Set the OSC address (starting with `/`) and an optional string argument for that cue.
 6. Click **Start listening**. **Test** sends a cue straight away.
 
-Your settings are saved automatically. Presenter Bridge checks once a day for a new version and shows a strip at the top of the window when one is out; **Check for Updates** at the bottom checks now and lets you turn the daily check off.
+Your settings are saved automatically. OSC Presenter Bridge checks once a day for a new version and shows a strip at the top of the window when one is out; **Check for Updates** at the bottom checks now and lets you turn the daily check off.
