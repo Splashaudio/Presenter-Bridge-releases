@@ -1,6 +1,6 @@
 # Presenter Bridge
 
-Presenter Bridge turns a PerfectCue presenter remote into an OSC controller. It listens for the remote's button presses (the receiver shows up as a USB keyboard) and sends an OSC message over UDP for each one, to one or two destinations: ProPresenter, QLab, a lighting desk, or anything else that takes OSC.
+Presenter Bridge turns a USB presenter remote into an OSC controller. It listens for the remote's button presses (the receiver shows up as a USB keyboard) and sends an OSC message over UDP for each one, to one or two destinations: ProPresenter, QLab, a lighting desk, or anything else that takes OSC.
 
 **Download the latest version from [Releases](../../releases/latest).**
 
