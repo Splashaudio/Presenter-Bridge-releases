@@ -1,0 +1,9 @@
+{
+  "version": "1.2.0",
+  "notes": "Check for Updates, a Support Presenter Bridge link (Ko-fi) and a link to the Splashaudio website at the bottom of the app.",
+  "download": {
+    "mac": "https://github.com/Splashaudio/Presenter-Bridge-releases/releases/download/v1.2.0/Presenter-Bridge-mac-1.2.0.zip",
+    "windows": "https://github.com/Splashaudio/Presenter-Bridge-releases/releases/download/v1.2.0/Presenter-Bridge-windows-1.2.0.zip"
+  },
+  "page": "https://github.com/Splashaudio/Presenter-Bridge-releases/releases/latest"
+}
