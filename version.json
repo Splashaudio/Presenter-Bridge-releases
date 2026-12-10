@@ -1,9 +1,9 @@
 {
-  "version": "1.2.1",
-  "notes": "The app is now called OSC Presenter Bridge.",
+  "version": "1.2.2",
+  "notes": "On a Mac, the pointer turns into a hand over the links at the bottom of the window.",
   "download": {
-    "mac": "https://github.com/Splashaudio/Presenter-Bridge-releases/releases/download/v1.2.1/OSC-Presenter-Bridge-mac-1.2.1.zip",
-    "windows": "https://github.com/Splashaudio/Presenter-Bridge-releases/releases/download/v1.2.1/OSC-Presenter-Bridge-windows-1.2.1.zip"
+    "mac": "https://github.com/Splashaudio/Presenter-Bridge-releases/releases/download/v1.2.2/OSC-Presenter-Bridge-mac-1.2.2.zip",
+    "windows": "https://github.com/Splashaudio/Presenter-Bridge-releases/releases/download/v1.2.2/OSC-Presenter-Bridge-windows-1.2.2.zip"
   },
   "page": "https://github.com/Splashaudio/Presenter-Bridge-releases/releases/latest"
 }
