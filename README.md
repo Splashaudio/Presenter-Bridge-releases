@@ -12,8 +12,8 @@ OSC Presenter Bridge is free. If you find it useful, you can [support it on Ko-f
 
 - Needs macOS 13 (Ventura) or later on Apple silicon (M1 or newer).
 - Download `OSC-Presenter-Bridge-mac-<version>.zip`, unzip it, and move **OSC Presenter Bridge.app** to Applications.
-- The first time you open it, macOS may say it's from an unidentified developer. Right-click (or Control-click) the app, choose **Open**, then **Open** again. Or go to System Settings ▸ Privacy & Security and click **Open Anyway**.
-- macOS asks for Accessibility permission so the app can hear the remote while another app is in front. Allow it in System Settings ▸ Privacy & Security ▸ Accessibility.
+- The app is signed and notarized by Apple, so it opens with a normal double-click.
+- The first time you press a button on the remote, macOS asks for Accessibility permission so the app can hear it while another app is in front. Allow it in System Settings ▸ Privacy & Security ▸ Accessibility. If you installed an earlier version and it stopped responding, remove the old **OSC Presenter Bridge** entry there and allow the app again.
 
 ## Windows
 
