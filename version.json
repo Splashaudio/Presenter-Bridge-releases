@@ -1,9 +1,9 @@
 {
-  "version": "1.2.2",
-  "notes": "On a Mac, the pointer turns into a hand over the links at the bottom of the window.",
+  "version": "1.2.3",
+  "notes": "On Windows, the window now fits above the taskbar so the footer stays visible when the update strip shows.",
   "download": {
-    "mac": "https://github.com/Splashaudio/Presenter-Bridge-releases/releases/download/v1.2.2/OSC-Presenter-Bridge-mac-1.2.2.zip",
-    "windows": "https://github.com/Splashaudio/Presenter-Bridge-releases/releases/download/v1.2.2/OSC-Presenter-Bridge-windows-1.2.2.zip"
+    "mac": "https://github.com/Splashaudio/Presenter-Bridge-releases/releases/download/v1.2.3/OSC-Presenter-Bridge-mac-1.2.3.zip",
+    "windows": "https://github.com/Splashaudio/Presenter-Bridge-releases/releases/download/v1.2.3/OSC-Presenter-Bridge-windows-1.2.3.zip"
   },
   "page": "https://github.com/Splashaudio/Presenter-Bridge-releases/releases/latest"
 }
