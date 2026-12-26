@@ -17,9 +17,7 @@ OSC Presenter Bridge is free. If you find it useful, you can [support it on Ko-f
 
 ## Windows
 
-- Needs Windows 10 or 11 (64-bit). Nothing else to install.
-- Download `OSC-Presenter-Bridge-windows-<version>.zip`, extract it (right-click the zip, choose **Extract All**), and run **OSC Presenter Bridge.exe**.
-- If Windows SmartScreen warns about an unknown publisher, click **More info** ▸ **Run anyway**.
+The Windows version isn't available at the moment. We're working on an updated version.
 
 ## Using OSC Presenter Bridge
 
