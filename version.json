@@ -1,8 +1,9 @@
 {
-  "version": "1.2.3",
-  "notes": "On Windows, the window now fits above the taskbar so the footer stays visible when the update strip shows.",
+  "version": "1.2.4",
+  "notes": "The Windows app has been rebuilt and is now a single, larger download. Your settings carry over. No changes to the Mac app.",
   "download": {
-    "mac": "https://github.com/Splashaudio/Presenter-Bridge-releases/releases/download/v1.2.3/OSC-Presenter-Bridge-mac-1.2.3.zip"
+    "mac": "https://github.com/Splashaudio/Presenter-Bridge-releases/releases/download/v1.2.4/OSC-Presenter-Bridge-mac-1.2.4.zip",
+    "windows": "https://github.com/Splashaudio/Presenter-Bridge-releases/releases/download/v1.2.4/OSC-Presenter-Bridge-windows-1.2.4.zip"
   },
   "page": "https://github.com/Splashaudio/Presenter-Bridge-releases/releases/latest"
 }
