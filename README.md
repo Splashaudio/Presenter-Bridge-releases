@@ -17,11 +17,14 @@ OSC Presenter Bridge is free. If you find it useful, you can [support it on Ko-f
 
 ## Windows
 
-The Windows version isn't available at the moment. We're working on an updated version.
+- Needs 64-bit Windows 10 or 11.
+- Download `OSC-Presenter-Bridge-windows-<version>.zip`, unzip it, and run **OSC Presenter Bridge.exe**. There's nothing else to install.
+- The app isn't code-signed yet, so Windows may show a notice the first time you open it.
+- Settings from earlier versions carry over.
 
 ## Using OSC Presenter Bridge
 
-1. Plug in the PerfectCue receiver.
+1. Plug in the presenter remote's USB receiver.
 2. Enter the IP address and UDP port for destination **A**, and optionally **B**. Tick each destination you want to send to.
 3. Choose **Same message to both**, or **Different message per destination** to give each cue its own address and argument for A and B. Leave an address empty to send nothing to that destination for that cue.
 4. Press **Learn** on a cue row, then press a button on the remote.
