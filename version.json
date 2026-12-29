@@ -2,8 +2,8 @@
   "version": "1.2.4",
   "notes": "The Windows app has been rebuilt and is now a single, larger download. Your settings carry over. No changes to the Mac app.",
   "download": {
-    "mac": "https://github.com/Splashaudio/Presenter-Bridge-releases/releases/download/v1.2.4/OSC-Presenter-Bridge-mac-1.2.4.zip",
-    "windows": "https://github.com/Splashaudio/Presenter-Bridge-releases/releases/download/v1.2.4/OSC-Presenter-Bridge-windows-1.2.4.zip"
+    "mac": "https://www.splashaudio.co.nz/downloads#presenterbridge",
+    "windows": "https://www.splashaudio.co.nz/downloads#presenterbridge"
   },
-  "page": "https://github.com/Splashaudio/Presenter-Bridge-releases/releases/latest"
+  "page": "https://www.splashaudio.co.nz/downloads#presenterbridge"
 }
